@@ -139,3 +139,7 @@ The portable build runs Vinext directly without a host `timeout` command. The ma
 Original proprietary material is reserved to Jason Paul Edwards. Commercial use, redistribution, resale and white-label licensing require prior written authorization and agreed licensing fees, except where existing licenses, applicable law or GitHub terms permit otherwise. Third-party materials retain their respective licenses.
 
 For pricing and licensing inquiries, visit [jasonpauledwards.com](https://jasonpauledwards.com/). See [LICENSE](LICENSE) for applicable terms.
+
+## automated validation
+
+[GitHub Actions workflow](https://github.com/cuzzaintit321/quizrush/actions/workflows/validate.yml) checks typeScript checking, ESLint and application build. Multiplayer session behavior and deployed D1 integration require separate end-to-end testing.
