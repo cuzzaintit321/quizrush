@@ -1,8 +1,23 @@
 ![QuizRush — Big brains. Fast fingers. Bragging rights.](assets/quizrush-cover.jpg)
 
-# vinext-starter
+# QuizRush — Multiplayer Trivia
 
-A clean full-stack starter running on [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and Drizzle support.
+[![Automated checks](https://github.com/cuzzaintit321/quizrush/actions/workflows/validate.yml/badge.svg)](https://github.com/cuzzaintit321/quizrush/actions/workflows/validate.yml)
+
+A full-stack multiplayer trivia application built with TypeScript, React, [Vinext](https://github.com/cloudflare/vinext), Drizzle and a Cloudflare-compatible runtime.
+
+## Engineering overview
+
+QuizRush is a room-based multiplayer trivia game for 2–8 players, with 15 timed questions, speed-based scoring, leaderboards and rematches. The React client polls the game API for session updates and restores a browser session after refresh; game rules and persistence live on the server side. Deployed multiplayer synchronization and D1 integration require separate acceptance testing.
+
+**Source map**
+
+- [`app`](app) — Game interface and API routes.
+- [`db`](db) — Persistence layer.
+- [`drizzle`](drizzle) — Schema and migrations.
+- [`components`](components) — Reusable UI.
+- [`worker`](worker) — Hosting runtime.
+- [`lib`](lib) — Game engine and shared logic.
 
 ## Prerequisites
 
@@ -140,6 +155,6 @@ Original proprietary material is reserved to Jason Paul Edwards. Commercial use,
 
 For pricing and licensing inquiries, visit [jasonpauledwards.com](https://jasonpauledwards.com/). See [LICENSE](LICENSE) for applicable terms.
 
-## automated validation
+## Automated validation
 
-[GitHub Actions workflow](https://github.com/cuzzaintit321/quizrush/actions/workflows/validate.yml) checks typeScript checking, ESLint and application build. Multiplayer session behavior and deployed D1 integration require separate end-to-end testing.
+[GitHub Actions workflow](https://github.com/cuzzaintit321/quizrush/actions/workflows/validate.yml) runs TypeScript checks, ESLint and an application build. Multiplayer session behavior and deployed D1 integration require separate end-to-end testing.
